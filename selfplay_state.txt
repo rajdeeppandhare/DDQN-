@@ -1,0 +1,5 @@
+episode=47
+epsilon_a=0.079971
+epsilon_b=0.079955
+best_a=1438.7266
+best_b=1779.8564
